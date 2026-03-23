@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Twig</title>
+  <meta name="description" content="Privacy Policy for Twig, a cross-platform presentation editor.">
+  <link rel="canonical" href="https://twig.pages.dev/privacy">
+  <link rel="icon" href="/Twig.svg" type="image/svg+xml">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #1A1D23;
+      --bg-top: #2A2D35;
+      --surface: #2A2D35;
+      --border: #363940;
+      --text: #e8eaed;
+      --text-muted: #8A9099;
+      --accent: #3ECEC5;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 40%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 3rem 1.5rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    nav {
+      margin-bottom: 3rem;
+      opacity: 0;
+      animation: fadeUp 0.5s ease forwards;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.05s forwards;
+    }
+
+    .updated {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.1s forwards;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.15s forwards;
+    }
+
+    .section h2 {
+      font-size: 1rem;
+      font-weight: 500;
+      margin-bottom: 0.6rem;
+      color: var(--text);
+    }
+
+    .section p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    .section p + p {
+      margin-top: 0.6rem;
+    }
+
+    .highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 2rem 0;
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.15s forwards;
+    }
+
+    .highlight p {
+      color: var(--text);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    .section a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .section a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      opacity: 0;
+      animation: fadeUp 0.5s ease 0.2s forwards;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.8rem;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: var(--accent); }
+    footer span { color: var(--border); margin: 0 0.6rem; font-size: 0.7rem; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav><a href="/">← twig</a></nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: March 23, 2026</p>
+
+    <div class="highlight">
+      <p>Twig is an offline-first desktop application. We do not collect, transmit, or store any of your personal data.</p>
+    </div>
+
+    <div class="section">
+      <h2>What data does Twig collect?</h2>
+      <p>None. Twig runs entirely on your local machine. Your presentations (.tb files) are stored locally on your device and are never uploaded to any server. Twig does not require an account, does not use analytics or tracking, and does not phone home.</p>
+    </div>
+
+    <div class="section">
+      <h2>Network access</h2>
+      <p>Twig may connect to the internet solely to check for application updates via GitHub Releases. No personal information is transmitted during this process.</p>
+    </div>
+
+    <div class="section">
+      <h2>Third-party services</h2>
+      <p>Twig does not integrate with or send data to any third-party services, advertising networks, or analytics providers.</p>
+    </div>
+
+    <div class="section">
+      <h2>Local storage</h2>
+      <p>Twig stores application preferences and recent file history locally on your device using standard OS-level storage mechanisms (e.g., Electron's userData directory). This data never leaves your device.</p>
+    </div>
+
+    <div class="section">
+      <h2>Children's privacy</h2>
+      <p>Twig does not collect personal information from anyone, including children under the age of 13.</p>
+    </div>
+
+    <div class="section">
+      <h2>Changes to this policy</h2>
+      <p>If this privacy policy is updated, the changes will be posted on this page with a revised "Last updated" date. Since Twig collects no data, substantive changes are unlikely.</p>
+    </div>
+
+    <div class="section">
+      <h2>Contact</h2>
+      <p>If you have questions about this privacy policy, you can open an issue on <a href="https://github.com/boomzero/twig">GitHub</a>.</p>
+    </div>
+
+    <footer>
+      <a href="/">Home</a>
+      <span>·</span>
+      <a href="https://github.com/boomzero/twig">GitHub</a>
+      <span>·</span>
+      <a href="https://github.com/boomzero">© boomzero</a>
+    </footer>
+  </div>
+</body>
+</html>
