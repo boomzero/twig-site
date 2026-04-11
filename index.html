@@ -117,6 +117,20 @@
       flex-shrink: 0;
     }
 
+    .mas {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 2rem;
+      opacity: 0;
+      animation: fadeUp 0.6s ease 0.28s forwards;
+    }
+    .mas a {
+      display: inline-block;
+      transition: transform 0.2s ease;
+    }
+    .mas a:hover { transform: translateY(-1px); }
+    .mas img { height: 40px; display: block; }
+
     .details {
       display: flex;
       flex-wrap: wrap;
@@ -189,6 +203,12 @@
       <a class="btn btn-ghost" href="https://github.com/boomzero/twig">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.38c.6.1.82-.26.82-.58v-2.16c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 00-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 011.84 1.24 2.56 2.56 0 003.5 1 2.56 2.56 0 01.76-1.61c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 011.24-3.22 4.3 4.3 0 01.12-3.18s1-.33 3.3 1.23a11.38 11.38 0 016 0c2.28-1.56 3.29-1.23 3.29-1.23a4.3 4.3 0 01.12 3.18 4.64 4.64 0 011.23 3.22c0 4.61-2.8 5.63-5.48 5.92a2.87 2.87 0 01.82 2.23v3.29c0 .32.22.7.82.58A12 12 0 0012 .3"/></svg>
         GitHub
+      </a>
+    </div>
+
+    <div class="mas">
+      <a href="https://apps.apple.com/us/app/twig-presentation-editor/id6761291348">
+        <img src="/mac-app-store-badge.svg" alt="Download on the Mac App Store" />
       </a>
     </div>
 
